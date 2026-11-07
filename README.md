@@ -107,7 +107,7 @@ Don't know how? Watch [my tutorial](https://youtu.be/eF_uPVLCG-E?t=45).
   - Uses NVIDIA OpenGL extensions to drastically increase the performance of the game. **Only works on NVIDIA 16 series and higher GPUs, the mod will not do anything on other GPUs**
   - **Requires Sodium**
 - [Particle Core](https://modrinth.com/mod/particle-core)
-  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ❌ Fabric ✔ NeoForge ✔
+  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ✔ Fabric ✔ NeoForge ✔
   - Adds optimizations to particle rendering
   - **Requires Fabric API, Fzzy Config, & Fabric Language Kotlin**
   - **New addition to the mod list since the most recent video**
@@ -116,7 +116,7 @@ Don't know how? Watch [my tutorial](https://youtu.be/eF_uPVLCG-E?t=45).
   - Makes activator rails turn on and off faster
   - **New addition to the mod list since the most recent video**
 - [ResourcePackCached](https://modrinth.com/mod/resourcepackcached)
-  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ❌ Fabric ✔ NeoForge ✔
+  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ✔ Fabric ✔ NeoForge ✔
   - Keeps server resource packs loaded in the background so you don't need to reload them every time you leave and join a server
   - **New addition to the mod list since the most recent video**
 - [Saturn](https://modrinth.com/mod/saturn)
@@ -162,11 +162,11 @@ Don't know how? Watch [my tutorial](https://youtu.be/eF_uPVLCG-E?t=45).
   - **Requires Fabric API**
   - **New addition to the mod list since the most recent video**
 - [Better Mount HUD](https://modrinth.com/mod/better-mount-hud)
-  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ❌ Fabric ✔ NeoForge ❌
+  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ✔ Fabric ✔ NeoForge ❌
   - Prevents your HUD information from being hidden when riding a horse
   - **New addition to the mod list since the most recent video**
 - [Better Ping Display](https://modrinth.com/mod/better-ping-display-fabric) **(use [Ping Display](https://modrinth.com/mod/ping-display) for Fabric 26.x+, NeoForge not available for 26.x+ yet)**
-  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ❌ Fabric ✔ [NeoForge](https://modrinth.com/mod/better-ping-display) ✔
+  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ✔ Fabric ✔ [NeoForge](https://modrinth.com/mod/better-ping-display) ✔
   - Changes player list (tab list) to show ping numbers instead of ping bars
 - [Better Statistics Screen](https://modrinth.com/mod/better-stats)
   - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ✔ Fabric ✔ NeoForge (1.21.8+) ✔
@@ -177,11 +177,11 @@ Don't know how? Watch [my tutorial](https://youtu.be/eF_uPVLCG-E?t=45).
   - Lets you see capes from OptiFine, LabyMod, and MinecraftCapes without installing those mods
   - **Requires Fabric API & Fabric Language Kotlin**
 - [Chat Patches](https://modrinth.com/mod/chatpatches)
-  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ❌ Fabric ✔ NeoForge ❌
+  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ✔ Fabric ✔ NeoForge ❌
   - Allows you to view your cape from mods like OptiFine
   - **Requires Fabric API & YetAnotherConfigLib**
 - [Concentration](https://modrinth.com/mod/concentration) **(alternative mod for 1.21.9+: [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders))**
-  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ❌ Fabric ✔ NeoForge ✔
+  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ✔ Fabric ✔ NeoForge ✔
   - Makes your fullscreen window borderless
   - **Requires Fabric API**
 - [Controlling](https://modrinth.com/mod/controlling)
@@ -220,7 +220,7 @@ Don't know how? Watch [my tutorial](https://youtu.be/eF_uPVLCG-E?t=45).
   - Adds support for shader packs, just like OptiFine
   - **Requires Sodium**
 - [Language Reload](https://modrinth.com/mod/language-reload)
-  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ❌ Fabric ✔ NeoForge ❌
+  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ✔ Fabric ✔ NeoForge ❌
   - Adds a great-looking GUI for switching languages and makes switching them instantaneous
   - **Requires Fabric API**
 - [MiniHUD](https://modrinth.com/mod/minihud)
@@ -235,14 +235,14 @@ Don't know how? Watch [my tutorial](https://youtu.be/eF_uPVLCG-E?t=45).
   - Fixes [the little pixel-wide gaps](https://bugs.mojang.com/browse/MC-73186) in items and blocks in the game
   - **Requires Fabric API**
 - [No Chat Reports](https://modrinth.com/mod/no-chat-reports)
-  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ❌ Fabric ✔ NeoForge ✔
+  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ✔ Fabric ✔ NeoForge ✔
   - Removes signatures from your chat messages to make them unreportable and disables in-game telemetry (data collection)
 - [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options)
   - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ Fabric ✔ 26.3 ✔ NeoForge ✔ **(26.1 only on Fabric currently)**
   - Makes the Sodium video settings use all of your screen real estate
   - **Requires Sodium**
 - [Replay Mod](https://www.replaymod.com)
-  - 1.21.1 ✔ ✔ 1.21.11 ✔ 26.1.2 ❌ 26.2 ✔ 26.3 ❌ Fabric ✔ NeoForge ❌
+  - 1.21.1 ✔ ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ✔ Fabric ✔ NeoForge ❌
   - Allows for viewing of past in-game Minecraft sessions from a spectator POV and rendering of videos from this POV (very simplified explanation)
 - [Screenshot to Clipboard](https://modrinth.com/mod/screenshot-to-clipboard)
   - 1.21.1 ✔ 1.21.11 ❌ 26.1.2 ❌ 26.2 ❌ 26.3 ❌ Fabric ✔ NeoForge ✔
@@ -252,7 +252,7 @@ Don't know how? Watch [my tutorial](https://youtu.be/eF_uPVLCG-E?t=45).
   - Adds formatting controls to book writing
   - **New addition to the mod list since the most recent video**
 - [Server Pack Unlocker](https://modrinth.com/mod/server-pack-unlocker)
-  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ❌ Fabric ✔ NeoForge ❌
+  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ✔ Fabric ✔ NeoForge ❌
   - Allows you to disable and move server resource packs around like any other resource pack
   - **New addition to the mod list since the most recent video**
 - [Sodium Options API](https://modrinth.com/mod/sodium-options-api) **(not needed in 1.21.11+)**
