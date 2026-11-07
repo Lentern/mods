@@ -330,6 +330,9 @@ Don't know how? Watch [my tutorial](https://youtu.be/eF_uPVLCG-E?t=45).
   - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ✔ Fabric ✔ NeoForge ✔
   - Similar to Cloth Config API, but for certain other mods
   - **Requires Fabric API**
+- [ZConfig](https://modrinth.com/mod/zconfig)
+  - 1.21.1 ✔ 1.21.11 ✔ 26.1.2 ✔ 26.2 ✔ 26.3 ✔ Fabric ✔ NeoForge ❌
+  - Required for Fast Noise
 
 ### Bonus mod
 
